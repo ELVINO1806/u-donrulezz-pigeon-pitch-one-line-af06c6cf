@@ -8,6 +8,7 @@ DEST_FILE = os.path.join(DEST_DIR, "entry.txt")
 
 
 def main():
+    # Cap check: entry must fit the 200-character limit.
     if len(ENTRY) > LIMIT:
         sys.stderr.write("entry exceeds the 200 character cap\n")
         return 1
